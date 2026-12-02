@@ -88,6 +88,22 @@ There are two ways to achieve this:
   will only show this folder. You can add additional folders; slideshow will then show photos from all of these folders.
   The folders will be listed in the Stream Card; just press the blue trash bin icon to remove those folders.
 
+## Leaving folders out of the slideshow
+
+*Settings / Filters/Moments / Ignored Directories* takes folder names, separated by commas. Case
+doesn't matter, and `*` stands for any text: `Private,*thumbnails` leaves out every folder named
+`Private` and every folder whose name ends with `thumbnails`, together with all of their
+subfolders, in all Streams.
+
+Box, Flickr, Mega and the Gallery find photos by searching the whole Stream rather than going
+through its folders, so there the setting works only in a Stream rooted at folders (see
+[Slideshow from a subfolder](#slideshow-from-a-subfolder)). To show only a few folders out of many,
+rooting the Stream at them is the easier way anyway.
+
+To keep a single photo out of the slideshow, move it into a folder such as `hidden` on your share
+and add `hidden` to *Ignored Directories*. PhotoCloud never moves or deletes your photos itself;
+pausing the slideshow shows where the photo is, so that you can find it.
+
 ## Slideshow from multiple Streams
 
 Just touch the Stream icon, located to the left corner of the Stream card.
@@ -96,8 +112,13 @@ The main screen listing four stream cards:
 
 <a href="images/stream_cards.jpg"><img src="images/stream_cards.jpg" width="180px"></a>
 
-You will be able to check multiple streams; then just touch the upper-right *Start Slideshow* button
-to start slideshow from all of those streams.
+You will be able to check multiple streams; then just touch the upper-right *Slideshow Selected* button
+to start slideshow from all of those streams. *Show Selected On App Start*, in the same menu, makes
+those streams the slideshow that starts on its own: from the Slideshow launcher icon, as the
+screensaver, and on Android 9 and older on boot or when the power cable is connected.
+
+A Samba Stream shows one share. To show several shares together, add a Stream for each share and
+select them all here.
 
 ## Adding more Streams
 

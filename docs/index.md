@@ -84,10 +84,10 @@ A short 3 minute introduction video:
 PhotoCloud is a [free download at Google Play](https://play.google.com/store/apps/details?id=sk.baka.photoframe).
 No ads, no subscription. There are two separate one-time in-app purchases:
 
-* The “Remove Nagging Screen” purchase removes the “please purchase” image the free version
-  shows once in a while during the slideshow;
-* The “Daydream” purchase lets PhotoCloud run as the Android screen saver (Daydream), which
-  starts when the device is charging or docked.
+* The “Remove Nagging Screen” purchase (€9.99 or the local equivalent) removes the “please
+  purchase” image the free version shows once in a while during the slideshow;
+* The “Daydream” purchase (€3.99 or the local equivalent) lets PhotoCloud run as the Android
+  screen saver (Daydream), which starts when the device is charging or docked.
 
 The in-app purchases are located in PhotoCloud Settings - simply touch the appropriate item to launch Google Play purchase process.
 If the "Purchase" items are missing, it could be that the In-App Purchases API

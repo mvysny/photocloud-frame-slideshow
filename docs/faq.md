@@ -134,6 +134,23 @@ start slideshow from a Stream (or a combination of Streams)
 
 And others.
 
+### Pausing, And Skipping To The Next Photo
+
+In the PhotoCloud release after 1.19.0, you can skip a photo without stopping the slideshow:
+
+| | Touch screen | TV remote or keyboard |
+|---|---|---|
+| Next photo, the slideshow goes on | swipe to the left | right arrow, *Next*, *Fast forward* |
+| Pause and go back, up to five photos | swipe to the right | left arrow, *Previous*, *Rewind* |
+| Pause or resume | tap | *OK* (the middle button), *Play/Pause* |
+| Photo details (EXIF) | pause, then tap the lower bar | down arrow |
+
+The slideshow stays paused until you resume it. When it's paused at the newest photo, going to the next
+photo resumes it.
+
+To keep children from pausing the frame or flicking through the photos, set *Settings / Screen / Screen Lock*:
+the slideshow then pauses only after a long touch, and the swipes are off. The remote still works.
+
 ### Removing All Widgets From The Slideshow
 
 To remove all widgets, please make sure all of the following settings are off:

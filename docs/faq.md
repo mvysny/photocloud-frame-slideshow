@@ -148,6 +148,9 @@ In the PhotoCloud release after 1.19.0, you can skip a photo without stopping th
 The slideshow stays paused until you resume it. When it's paused at the newest photo, going to the next
 photo resumes it.
 
+When PhotoCloud runs as the Android screen saver (Daydream), the "next photo" buttons of the remote or keyboard
+work too. Any other button or a touch ends the screen saver.
+
 To keep children from pausing the frame or flicking through the photos, set *Settings / Screen / Screen Lock*:
 the slideshow then pauses only after a long touch, and the swipes are off. The remote still works.
 

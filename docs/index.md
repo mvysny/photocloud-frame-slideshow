@@ -43,7 +43,7 @@ so your photos never have to leave your home.
 - Moments: show only photos from a date range
 - Show photos more than 6 months old less often
 - Background music from the device
-- Day and night brightness and dimming
+- Day and night brightness and dimming; on phones and tablets, the screen can turn off at night and back on in the morning
 - Starts automatically on boot or when the charger is connected (Android 9 and older; see the [FAQ](faq.html#launching-photocloud-at-boot-up-time)), stops when the charger is disconnected
 - Browse the photos of a source by hand
 - Cast the slideshow to your TV with Chromecast (Android 13 and older)

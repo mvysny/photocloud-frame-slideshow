@@ -154,6 +154,21 @@ work too. Any other button or a touch ends the screen saver.
 To keep children from pausing the frame or flicking through the photos, set *Settings / Screen / Screen Lock*:
 the slideshow then pauses only after a long touch, and the swipes are off. The remote still works.
 
+### Turning The Screen Off At Night
+
+In the PhotoCloud release after 1.19.0, *Settings / Screen / Turn The Screen Off At Night* lets the
+screen go dark in the evening and turns it back on in the morning. Set the hours with *End Of the Day* and
+*Start Of the Day* just above it, and leave the slideshow running.
+
+* The screen goes off once your device's own screen timeout runs out after the *End Of the Day*. If
+  the timeout in Android's display settings is set to *Never*, or *Stay awake* is on in the developer
+  options, the screen stays on; the setting tells you so.
+* In the morning, the screen may turn on up to 10 minutes late.
+* If you wake the device at night, the slideshow shows, also over the lock screen, and the screen goes off
+  again after the timeout. Leaving the slideshow still asks for your PIN.
+* PhotoCloud can't bring back a slideshow that you closed, or that ended when the device restarted.
+* It works on phones and tablets, not on TVs and not in the screen saver (Daydream).
+
 ### Removing All Widgets From The Slideshow
 
 To remove all widgets, please make sure all of the following settings are off:
